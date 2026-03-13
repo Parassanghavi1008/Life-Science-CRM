@@ -1,6 +1,10 @@
-# 🧪 Life-Science-CRM – AI Powered Quality Management System (QMS)
+# 🧪 Life-Science-CRM – AI-Powered Quality Management System (QMS)
 
-## 📌 Project Overview
+🚀 **QA Assignment Submission – Life Science QMS Platform**
+
+---
+
+# 📌 Project Overview
 
 **Life-Science-CRM** is an **AI-powered Quality Management System (QMS)** designed for pharmaceutical and life sciences organizations to manage quality processes across the manufacturing and supply chain.
 
@@ -179,9 +183,24 @@ Responsible for:
 
 ---
 
+# 📂 Project Documentation
+
+Detailed documents explaining the **QMS modules and QA strategy** used in this project.
+
+📄 QMS Modules Explanation
+[View Document](https://docs.google.com/document/d/1hah74MXhaQvZktCn3vzqE_A4K3pUixvRpdj8wAfpZ-Y/edit?usp=sharing)
+
+📄 Testing Strategy
+[View Document](https://docs.google.com/document/d/1aTdz6n5D3LWjspMZeSvb2ZWennIAtlbUbhu81eAJkD4/edit?usp=sharing)
+
+📄 Test Plan
+[View Document](https://docs.google.com/document/d/1VaUXaz46ffQKk_lpIFIPANNuD80BO2rBC5a8ug7OqTg/edit?usp=sharing)
+
+---
+
 # 🧪 QA Testing Approach
 
-This repository also includes **manual testing performed on the Deviation Management module**.
+This repository includes **manual testing performed on the Deviation Management module**.
 
 ### Test Target
 
@@ -201,7 +220,10 @@ The following functionalities were tested:
 
 # 📋 Manual Test Case Documentation
 
-Manual testing was documented using structured QA test cases.
+Manual test cases were created to validate the functionality of the **Deviation Event module**.
+
+📊 **Test Case File**
+[View Test Cases](https://docs.google.com/spreadsheets/d/1eBsl9-3CXHm45REqW1V6c5IHAnegbWpPINtnoMHmJ1k/edit?usp=sharing)
 
 ### Test Coverage
 
@@ -211,7 +233,79 @@ Manual testing was documented using structured QA test cases.
 * UI Testing
 * Field Validation Testing
 
-  
+### Example Fields Tested
+
+* Short Description
+* Date of Discovery
+* Detected By
+* Source of Event
+* Department Owner
+* Event Category
+* Preliminary Criticality
+
+---
+
+# 🐞 Bug Reports
+
+Sample bug reports created during testing.
+
+📄 **Bug Report File**
+[View Bug Reports](https://docs.google.com/spreadsheets/d/1XKeG9q895Smg83qJdzxxSpicaP-ciu9aFVuNDwml-sE/edit?usp=sharing)
+
+Each report contains:
+
+* Bug ID
+* Steps to Reproduce
+* Expected Result
+* Actual Result
+* Severity and Priority
+* Screenshots
+
+---
+
+# 🤖 Automation Testing (Optional)
+
+Some scenarios suitable for **automation testing using Selenium** include:
+
+* Login validation
+* Form submission
+* Dropdown selection
+* Validation messages
+
+📂 Automation Folder
+[View Automation Scripts](Automation/)
+
+Automation helps improve **test coverage and regression testing efficiency**.
+
+---
+
+# 📷 Application Screenshots
+
+### Dashboard
+
+![Dashboard](Screenshots/dashboard.png)
+
+### Deviation Event Page
+
+![Deviation Page](Screenshots/deviation_page.png)
+
+### Quality Workflow
+
+![Workflow](Screenshots/workflow.png)
+
+---
+
+# 🧰 Tools & Technologies
+
+* Manual Testing
+* Selenium Automation (Optional)
+* AI-Assisted Test Case Generation
+* Web Application Testing
+
+---
+
+# 📁 Project Structure
+
 ```
 Life-Science-CRM-QA
 │
@@ -230,9 +324,6 @@ Life-Science-CRM-QA
 │
 ├── Automation
 │   ├── Selenium_Project
-│   │   ├── test_login.py
-│   │   ├── test_deviation_form.py
-│   │   └── requirements.txt
 │
 ├── Screenshots
 │   ├── dashboard.png
@@ -241,59 +332,7 @@ Life-Science-CRM-QA
 │
 └── TestData
     └── sample_test_data.xlsx
-
-    ```
-### Example Fields Tested
-
-* Short Description
-* Date of Discovery
-* Detected By
-* Source of Event
-* Department Owner
-* Event Category
-* Preliminary Criticality
-
-Test cases include **positive, negative, and boundary scenarios**.
-
----
-
-# 🤖 Automation Testing (Optional)
-
-Some scenarios are suitable for **automation testing using Selenium**.
-
-Example automation candidates:
-
-* Login validation
-* Form submission
-* Dropdown selection
-* Validation messages
-
-Automation helps improve **test coverage and regression testing efficiency**.
-
----
-
-# 🖥️ Screenshots
-
-### Dashboard
-
-*(Add screenshot here)*
-
-### Deviation Event Page
-
-*(Add screenshot here)*
-
-### Quality Workflow
-
-*(Add screenshot here)*
-
----
-
-# 🧰 Tools & Technologies
-
-* Manual Testing
-* Selenium Automation (Optional)
-* AI-Assisted Test Case Generation
-* Web Application Testing
+```
 
 ---
 
@@ -321,7 +360,7 @@ Skills:
 * HTML
 * CSS
 * JavaScript
-* Quality Management Systems (QMS)
+* Software Quality Assurance
 
 ---
 
