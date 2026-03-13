@@ -211,6 +211,38 @@ Manual testing was documented using structured QA test cases.
 * UI Testing
 * Field Validation Testing
 
+  
+```
+Life-Science-CRM-QA
+│
+├── README.md
+│
+├── Documentation
+│   ├── QMS_Modules_Explanation.md
+│   ├── Testing_Strategy.md
+│   └── Test_Plan.md
+│
+├── TestCases
+│   └── Deviation_Module_TestCases.xlsx
+│
+├── BugReports
+│   └── Sample_Bug_Report.md
+│
+├── Automation
+│   ├── Selenium_Project
+│   │   ├── test_login.py
+│   │   ├── test_deviation_form.py
+│   │   └── requirements.txt
+│
+├── Screenshots
+│   ├── dashboard.png
+│   ├── deviation_page.png
+│   └── workflow.png
+│
+└── TestData
+    └── sample_test_data.xlsx
+
+    ```
 ### Example Fields Tested
 
 * Short Description
